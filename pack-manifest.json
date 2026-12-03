@@ -1,7 +1,7 @@
 {
   "format": "repal-packs/1",
   "schema_version": 1,
-  "version": "packs-v8",
+  "version": "packs-v9",
   "boot": [
     "base-data",
     "base-abc",
@@ -9,7 +9,8 @@
     "base-bgm_hd-2",
     "base-f",
     "base-fbp",
-    "base-fire",
+    "base-fire-1",
+    "base-fire-2",
     "base-fonts",
     "base-gop",
     "base-maps",
@@ -27,16 +28,16 @@
   "shared": [],
   "packs": {
     "base-abc": {
-      "file": "p-49844c7a.rpk",
-      "sha256": "49844c7ab7e611d60abc8ef051e4ae6ba77cb27804afb0f7f74609f32bb285b5",
-      "size": 1672282,
+      "file": "p-fc161f0b.rpk",
+      "sha256": "fc161f0bd6b264baf61aa8f2a09a5db60f328c89c5f9e35d547408ed0fe5b5c9",
+      "size": 15355214,
       "encrypted": true,
-      "entry_count": 93,
+      "entry_count": 122,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-49844c7a.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-49844c7a.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-fc161f0b.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-fc161f0b.rpk"
       ],
-      "wrapped_key": "v1:4397fec88bb3b1f47088a2c4ddce794907a12aef747f34a2ead7f8e2173e9bc091461b21444e7f20fd274ea37ba86e5f99dc429b58b03d97db942c38"
+      "wrapped_key": "v1:c60d827ec4d0364684520600612b90cc29bc0c95efca131dea5805a8b6e8f9218f53fb63a2da8ecd1c062edc67e53b8be66c571d5f6a50d237dad884"
     },
     "base-bgm_hd-1": {
       "file": "p-f949f996.rpk",
@@ -45,10 +46,10 @@
       "encrypted": true,
       "entry_count": 27,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-f949f996.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-f949f996.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-f949f996.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-f949f996.rpk"
       ],
-      "wrapped_key": "v1:eda2d6a3bb76674d11e407437ff015b06fc55967a265a8713aa144a3f11affd6ee89347087b2529318ffeac664583e6205f2d9952d92efe615f4afdc"
+      "wrapped_key": "v1:e4b14487a175557606bdfe458f6067198f8567b65b1c4882e1259f1fa4af4014e8f3ffe9d1c971345a6304c07b3216eec499c3168ca94504910faa3f"
     },
     "base-bgm_hd-2": {
       "file": "p-55870fd2.rpk",
@@ -57,58 +58,70 @@
       "encrypted": true,
       "entry_count": 20,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-55870fd2.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-55870fd2.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-55870fd2.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-55870fd2.rpk"
       ],
-      "wrapped_key": "v1:ea09c7b1e0ee6321d07726c2e8402e728029630dc2e42aab78ab4dddea34f1b86cde729a3bca4c4d049c18878218b20a8a61ccb5cf3c364f66a8ff2f"
+      "wrapped_key": "v1:cc783cf202d3d07c3e2f68c7564615e957c91c63400ad295b4353417e7a47d0a5ea62e5a084992361a10ff12bed9043050280c8367fd271734a44f31"
     },
     "base-data": {
-      "file": "p-d848c4fb.rpk",
-      "sha256": "d848c4fb3e810b8b94a5d5728f7d9103e1e4d780c2b6fa59749451fda4590c00",
-      "size": 888432,
+      "file": "p-dc949b7b.rpk",
+      "sha256": "dc949b7bd0b38f449ce08dd3bd8ca13921d3f3d344e8d345b4800558dd23c87e",
+      "size": 897628,
       "encrypted": true,
-      "entry_count": 36,
+      "entry_count": 38,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-d848c4fb.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-d848c4fb.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-dc949b7b.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-dc949b7b.rpk"
       ],
-      "wrapped_key": "v1:91155b4bd249954b6a6b236df86aef5583efd59fe230f4f71ca37dac633f7f38184cc5ce6ae0176941e925bf030113aef96cf65dd8e1f5ea1f30ba3c"
+      "wrapped_key": "v1:40f64f76df5dc2512ee7d75ebb6a6cb9cd016c08408620e0bf472188dc8670e8a0cd12ea3f46ba3e63cc3bba00310595d3d81b4ceb4151800952a356"
     },
     "base-f": {
-      "file": "p-1e105b50.rpk",
-      "sha256": "1e105b50f9507d9ebf0cf87d3e6c3c08e23825256dd981b0d0a0753fbd21de64",
-      "size": 1432984,
+      "file": "p-d5ce1582.rpk",
+      "sha256": "d5ce1582461329f4ad05b156e539c4866fff604c863f2dcc777a0f8825578aef",
+      "size": 6633280,
       "encrypted": true,
       "entry_count": 57,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-1e105b50.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-1e105b50.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-d5ce1582.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-d5ce1582.rpk"
       ],
-      "wrapped_key": "v1:a539faede5889081e382c69c5ae10045df5a884f6db291186e8252290d4533e0673969c751584fd2c4438b401624d0fc2848d2b422406d86648c3802"
+      "wrapped_key": "v1:35bfd7d3daa5f0b4a01274b2eeac299ebd8030022b80cea3b49d82e59a91c4751bc3a4d0738122735968a4453fa4c93639dd3655a13afd537a4ba035"
     },
     "base-fbp": {
-      "file": "p-233eb040.rpk",
-      "sha256": "233eb0406601ce91ce440d05a0aa236dbb0e92056f81e824ac204e3362388ee4",
-      "size": 7225246,
+      "file": "p-6b415e54.rpk",
+      "sha256": "6b415e548f6d62c44f15c662c5319b24704d1017114f87a80ed0bb864b8f5c79",
+      "size": 13114670,
       "encrypted": true,
-      "entry_count": 144,
+      "entry_count": 190,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-233eb040.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-233eb040.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-6b415e54.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-6b415e54.rpk"
       ],
-      "wrapped_key": "v1:121507a4462199665540d829298b20c017af83008a96825420b6b10003787f2c36b63de851fdb5b295ed0e1069fd060c763b6bd0028296841966c415"
+      "wrapped_key": "v1:f113dff51ec9ac74a9bfda409dc292131061f849daad9d8c8fe106c2caffc6c83c1b0c0553c3533df5b89ace46a0feafda8fd4a2a09745bc8ca57da1"
     },
-    "base-fire": {
-      "file": "p-37bfeaac.rpk",
-      "sha256": "37bfeaacc717168a7be73eaa9f2524d941d9d0021944ca3cef23c2e35eff74fd",
-      "size": 7579684,
+    "base-fire-1": {
+      "file": "p-9a2f5bf9.rpk",
+      "sha256": "9a2f5bf9734e95d19a6d7c44e61b1f8ebf77a1e4c4d51314d9558f41f6e80fb0",
+      "size": 18538522,
       "encrypted": true,
-      "entry_count": 165,
+      "entry_count": 110,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-37bfeaac.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-37bfeaac.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-9a2f5bf9.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-9a2f5bf9.rpk"
       ],
-      "wrapped_key": "v1:d3087454b63aa3db35db18d5ab43be0efc92474d4bad490b4290e26fdb7b202e058ee7120a9beea68db632f999a398b80451dad029efff444f1ac132"
+      "wrapped_key": "v1:0bf530671d1985376219b7b6dc0a0d9b29f66f5e35c34082d9f919ac063cd005592958b830343a235da3d9169513992d5952c1680a4c7130d987a5b1"
+    },
+    "base-fire-2": {
+      "file": "p-b028e822.rpk",
+      "sha256": "b028e8223101e280207752a9255132370f4e38000b657b7a26a648845e067d9d",
+      "size": 13039886,
+      "encrypted": true,
+      "entry_count": 55,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-b028e822.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-b028e822.rpk"
+      ],
+      "wrapped_key": "v1:3bd763ffdff662411f31b930312d1438758dfe297a0935da560d149f51fe7659aade8421eeed4d9f8ad68df739fc97f74f780f1c9ae553c542fd6c65"
     },
     "base-fonts": {
       "file": "p-193ac60a.rpk",
@@ -117,10 +130,10 @@
       "encrypted": true,
       "entry_count": 3,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-193ac60a.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-193ac60a.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-193ac60a.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-193ac60a.rpk"
       ],
-      "wrapped_key": "v1:0b39009ddf02ee3697f42a2a5a99ca2309f21defd0613174ca6fd0a12c9bf25690e41f3c4f947593f40717e20a3d7d0c2105a7245b467cafa6dfb1c3"
+      "wrapped_key": "v1:f75c3f062c6bae154fee252b7de78bc0e30dfd98da4ec71c16e349c7e2dac730bd676c141415cb1463831b7f1dad1f708ddaff3bcffc92985483ca17"
     },
     "base-gop": {
       "file": "p-78228c66.rpk",
@@ -129,10 +142,10 @@
       "encrypted": true,
       "entry_count": 38,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-78228c66.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-78228c66.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-78228c66.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-78228c66.rpk"
       ],
-      "wrapped_key": "v1:0a3f1cba125b9aae7c6a6175551a70e75f10951f72bb82354a64fba2a03e2297cd8a48a736568fca0df0bdf5b239256bd968d1c8207f7a0884a2d40b"
+      "wrapped_key": "v1:cc44b08e536817c2546c779618db9a8310d4a9486a2e0a947e6731c1dd2e1cfd7d7c407d9fc43ae1c577e5833d4d8b80b0a43f6b7f0160990b868ca4"
     },
     "base-maps": {
       "file": "p-5edc2db2.rpk",
@@ -141,70 +154,70 @@
       "encrypted": true,
       "entry_count": 33,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-5edc2db2.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-5edc2db2.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-5edc2db2.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-5edc2db2.rpk"
       ],
-      "wrapped_key": "v1:412429235d1f65581dcbedaacbe75c9b4bbe8f459ed02947518bcd5586444420d021898d8067ebed41f98d7c29fe818c2f496e08689799a7d04e73cc"
+      "wrapped_key": "v1:63b88f9815edcd0e67fd0404c1bdbb4279ff94315715308131e96c38d6496364deaf36bbad9be923db258c055efc14ab4ad4f4e0aba71f43b907501e"
     },
     "base-maps_hd-1": {
-      "file": "p-a6221f7d.rpk",
-      "sha256": "a6221f7d3ad9af6ee33d42bfe1ce24d0e980a0e4c6696d8b0d4e055dfb122f5b",
-      "size": 18273293,
+      "file": "p-518819f7.rpk",
+      "sha256": "518819f7b2e7b3dd5660d0494015f509eac99b3f75b879ff1904bc9b301dfd69",
+      "size": 17826268,
       "encrypted": true,
-      "entry_count": 149,
+      "entry_count": 181,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-a6221f7d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-a6221f7d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-518819f7.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-518819f7.rpk"
       ],
-      "wrapped_key": "v1:36f62b1fb13b4f836b5b67f90ef0c853d81171296ffd416f7c1f53199b2e95d23515c7ef0a2a3c6b4fa86f51e832dbe0b573b5abf778243bce6dcc0e"
+      "wrapped_key": "v1:74bc08af3a3c0aaa7c1c83d5618b66cacc36099cfd2d46811f2ffb0d3b28f4588c207a2b431779f512df2ce68631598f63a849ba3935d1705a9dcd8c"
     },
     "base-maps_hd-2": {
-      "file": "p-019f252d.rpk",
-      "sha256": "019f252db46718788151099419ec0a677e4bac136fb2a4a50dbc1cf484f958aa",
-      "size": 6706738,
+      "file": "p-ebefef59.rpk",
+      "sha256": "ebefef59314fce70a5ee9e7c45e060ab30d67a4053cd410cea8e1542b0d344e2",
+      "size": 7637786,
       "encrypted": true,
-      "entry_count": 58,
+      "entry_count": 78,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-019f252d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-019f252d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-ebefef59.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-ebefef59.rpk"
       ],
-      "wrapped_key": "v1:86873fcba7d23345fcc1abb752bbcc01d8089ae7136ebbf8eac7c7b31ab3c8fe699d32f96008a63658b68062feef67a106b642946137beed5750b446"
+      "wrapped_key": "v1:a2738006b6af87b27ef3ee12bcafe63ba7feead3001b636f350f36149c5283686db229b11938acc50cd724bb30b672bdb4604197d8f83fb846e5bff1"
     },
     "base-mgo-1": {
-      "file": "p-5c7e8bd6.rpk",
-      "sha256": "5c7e8bd6206845bc3b87b153312b96157508fd2e25a5b985e5826b67fc124a82",
-      "size": 18244058,
+      "file": "p-ccd55a55.rpk",
+      "sha256": "ccd55a55b63279aecc954945e7df7c9a9b0260db9eed56fe0d84fc487c6d0d37",
+      "size": 18183484,
       "encrypted": true,
       "entry_count": 336,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-5c7e8bd6.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-5c7e8bd6.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-ccd55a55.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-ccd55a55.rpk"
       ],
-      "wrapped_key": "v1:5db168c300195704c5680edbbe4e12920e36b834f988dda09dd42be011e6c4371eaf50a6e8be149538822306007f3596f66ff121444b63a6921c173f"
+      "wrapped_key": "v1:0afe18c254aa36ed2aa860410b2f229df22f13835d020df53282c78ccb9ea8378b443001c820ca2bc167d6df1bbacd542da24ca69500a61d43fd7173"
     },
     "base-mgo-2": {
-      "file": "p-492ce720.rpk",
-      "sha256": "492ce7202f22732e0e4c021cc2665caacdf208f30ce55468803ddfed0d94af2f",
-      "size": 18378686,
+      "file": "p-65ea2877.rpk",
+      "sha256": "65ea287748b1c4beea39916a816fa497eac740638a86adcdc468ad1f4b9009b9",
+      "size": 18408486,
       "encrypted": true,
       "entry_count": 307,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-492ce720.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-492ce720.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-65ea2877.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-65ea2877.rpk"
       ],
-      "wrapped_key": "v1:959657c9bf2c9d3dc30eaf74335d2b84585d185ac1d228d388e1cb35968fa4d86d40a82b3a8188775bf8a57b154d9a59e2f023fa8b702ce9b2d56c31"
+      "wrapped_key": "v1:e7e7abf9d3520c82759d8d9cbae20283ed981bde10cafd4c6b5c352d21f294dc082eee62dfdcaa47cf10cb916eaa051a7d051047d1a07998750c63ed"
     },
     "base-mgo-3": {
-      "file": "p-fc83192a.rpk",
-      "sha256": "fc83192a33790bc354c1af4776705ddde853d0130b51cc7b9aaeb256a460fe7b",
-      "size": 3660169,
+      "file": "p-efa67d38.rpk",
+      "sha256": "efa67d3862c623148d96791890f9bd77c5f53426cfe2aaeefbc3d8407483c649",
+      "size": 3637265,
       "encrypted": true,
       "entry_count": 42,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-fc83192a.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-fc83192a.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-efa67d38.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-efa67d38.rpk"
       ],
-      "wrapped_key": "v1:5d2b7cef88f3b2bdef55849b07f19026d972e39439328b4d36a295df38c1d211741f2e641c41d4a2bcaa1298c66129b7b93a88e74c3fb84b0e35f4aa"
+      "wrapped_key": "v1:ec1c38226bbf3ced49c57ff935263c8fa9b21554d5a70bed4a46789d056e4ff7bba2eeb05710b2a8312fbc0c76441299982a32e9086939dcb270ffb8"
     },
     "base-midi": {
       "file": "p-92fd6ddd.rpk",
@@ -213,10 +226,10 @@
       "encrypted": true,
       "entry_count": 86,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-92fd6ddd.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-92fd6ddd.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-92fd6ddd.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-92fd6ddd.rpk"
       ],
-      "wrapped_key": "v1:393dbddfc54a046691564f3fea2e034381cc8a55cd71e1c8453cbdc1b3818ad1f922df99c9f40902e09ddb76bf051e6b8ac5742fa3e6001be9d3559e"
+      "wrapped_key": "v1:45b8b2b4c4bbd91d385fa12e22109925351b8d91a1d0a8e507dd2198753b9fb95a10e565a89ee62bce6292d4a52ec1c43a5092601a6e44def9c603e5"
     },
     "base-rix": {
       "file": "p-46022d11.rpk",
@@ -225,10 +238,10 @@
       "encrypted": true,
       "entry_count": 86,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-46022d11.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-46022d11.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-46022d11.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-46022d11.rpk"
       ],
-      "wrapped_key": "v1:f1fb024e10a3ebd86b62615c7b0e3b329e9f8c04e34bbedab690d876ccfe17ceac8c9226d14cf49f4ef7da68ebd284eaf8cb7c743fa53a4efed71b0c"
+      "wrapped_key": "v1:ff9f732c9bfb6ac7019dd930a11f53342d59159ed4496ecfa9e0d2b5a9e5346a0f5f6b3875dc6feb764fcd49a15a3106940d3e34114f8fc9bd147d0a"
     },
     "base-rng": {
       "file": "p-ac981547.rpk",
@@ -237,10 +250,10 @@
       "encrypted": true,
       "entry_count": 29,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-ac981547.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-ac981547.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-ac981547.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-ac981547.rpk"
       ],
-      "wrapped_key": "v1:871ea9faed17d6d6e2b3d4f1a16abbb1674e0c0b1481a097828787784702f88523e06711c8f1bdcacf0784871914b8b3cbf750ff4b01f70af72934ea"
+      "wrapped_key": "v1:a0309f427d7268640a0749b5a036a14dcdb3422dfdc2e04aea7ab4b3ac318ac6caf6eb41b23e6d8193baed40c333da8e792d03369ee0313831196513"
     },
     "base-sfx": {
       "file": "p-0e348a37.rpk",
@@ -249,34 +262,34 @@
       "encrypted": true,
       "entry_count": 211,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-0e348a37.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-0e348a37.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-0e348a37.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-0e348a37.rpk"
       ],
-      "wrapped_key": "v1:91b422f82f98cc7c81eafc33063a620b431d2abeaf5526502c322fd84bd7a8ce88d36ef204761dd4abd2a9de089f726bdf20828ca2fbf58fd253cf28"
+      "wrapped_key": "v1:df3856b67a204ac7b1e3d00fab7189c6a3de7f9142de4e6c3f6c616cf53ad592a3394d517017a6111a4845ca06b309cadf375cf24c8a5226e4662732"
     },
     "base-ui": {
-      "file": "p-4844092c.rpk",
-      "sha256": "4844092c4162ba307a68bf71ec9161f6295f98a9dbce21100af9480caa60de57",
-      "size": 11142246,
+      "file": "p-76765b7f.rpk",
+      "sha256": "76765b7f3be0f4c869d94fb875288b6ef902bbb146aee0a762a2d1584f767b23",
+      "size": 11046454,
       "encrypted": true,
-      "entry_count": 10,
+      "entry_count": 644,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-4844092c.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-4844092c.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-76765b7f.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-76765b7f.rpk"
       ],
-      "wrapped_key": "v1:bd1c3c63548f3c98eca79873a1011ea5a2bd0329889aa2afd4540c0e8cd6f671dd2b3a73f1be284f2733832f0dd39011ba1928b587105d97421c4406"
+      "wrapped_key": "v1:cde8c9e23c8be5f40f868c746a1e6dc342eca2c0b5ac3f429d548d1dd0745bedd3cc98ff01065ed93b3570b92034514cc0341f4df12358454995e4d5"
     },
     "ch01a-yuhang-abc": {
-      "file": "p-2d1be0e8.rpk",
-      "sha256": "2d1be0e86141460cac9ad7b79fa648e599375280a9c40cbdf5d288eb54b22fff",
-      "size": 14570,
+      "file": "p-e837c130.rpk",
+      "sha256": "e837c130b220e65f15fcbb34cb7f54fd90b376a38a7aac804ede22e5af2fe6a5",
+      "size": 1824,
       "encrypted": true,
-      "entry_count": 3,
+      "entry_count": 2,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-2d1be0e8.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-2d1be0e8.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-e837c130.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-e837c130.rpk"
       ],
-      "wrapped_key": "v1:d6c4851f3f0345d75e45306f302bbb1b02b9bb98547cccc8aa5ff81e158bb3fcb63363f645f174111d37d16d9945225428b5c8280729566dcf861be2"
+      "wrapped_key": "v1:e1d1578a6df4e72ccef4bd50ada4378c0995c7209c6622a24af8c701d6d119c50fa08d328f2567a5b6f9d8ec01b3c5aaa01010d4aa87ac3887fa7f02"
     },
     "ch01a-yuhang-bgm_hd": {
       "file": "p-333cc47b.rpk",
@@ -285,10 +298,10 @@
       "encrypted": true,
       "entry_count": 2,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-333cc47b.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-333cc47b.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-333cc47b.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-333cc47b.rpk"
       ],
-      "wrapped_key": "v1:67ebdb1c5bdb5d8b1e6fd64f654ebb924de220914d11504b549fa6b2ae59ceb190700f5c10372599957c59fd38805816380e4a4767c1d53c7fa8b981"
+      "wrapped_key": "v1:d8b56087ce0ba3f0a19abc81829e4f7bc8e30b8c96a84352dad83ba2d087dc63d28a8094c797a16809a39eb37628e3686f208f768e64dd9d680994e4"
     },
     "ch01a-yuhang-gop": {
       "file": "p-b09098ee.rpk",
@@ -297,10 +310,10 @@
       "encrypted": true,
       "entry_count": 32,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-b09098ee.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-b09098ee.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-b09098ee.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-b09098ee.rpk"
       ],
-      "wrapped_key": "v1:f85ca31cfdb00f41dfcc0155832bb52b0d5620d966508f1575ec84b577eab449b4606e67cf3f392bd55ae75fce7e4c3a596d56e20fa79e0197236558"
+      "wrapped_key": "v1:34ca236978130b37731273a5290521652905469f65f16e61eeb2d7b5af2c81ab99307ed73a156463c32290403f434aecacee2557c0a89e7dbed9959a"
     },
     "ch01a-yuhang-maps": {
       "file": "p-19463d2d.rpk",
@@ -309,34 +322,34 @@
       "encrypted": true,
       "entry_count": 6,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-19463d2d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-19463d2d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-19463d2d.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-19463d2d.rpk"
       ],
-      "wrapped_key": "v1:08bd8afccd1fce10f6b536453f2ee9c6d7cfe2c7c49c9db5398ff014404e4f870a91347f55f67694b783e6a7b8264ad764941cbdad853d50ad4c2bec"
+      "wrapped_key": "v1:db6a676c1f8d13b600df29b972681e4ee49dc073996b6a5afd2e43545f4fa5b30fd00cf87176623833aeabfcdc5f439272d2e6555cba3230b5430f37"
     },
     "ch01a-yuhang-maps_hd": {
-      "file": "p-be031e1f.rpk",
-      "sha256": "be031e1f636d98d3bb15064aa684cf8f2ee475e80069fd3a4f3bfce94134e7e4",
-      "size": 12775540,
+      "file": "p-1db42b33.rpk",
+      "sha256": "1db42b33335af50ab584f6640c2b95c0911521ab69734d0af03ede6346bb927d",
+      "size": 9098520,
       "encrypted": true,
-      "entry_count": 106,
+      "entry_count": 101,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-be031e1f.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-be031e1f.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-1db42b33.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-1db42b33.rpk"
       ],
-      "wrapped_key": "v1:27ab43015c696623f6bce4146b2807a705d0d87d148da2a5609a68458a0db669d2f78b312415103ebe4c9bd30cafe06b8be54897cf1cdddd87ec2136"
+      "wrapped_key": "v1:820efdd945a5ac1081627b506dc3c9b7aa6b11af68e50e3f77238aa3e6e45b87ef37fa3779eee0d64e63843f064e11aa2fdb6763a70b9dacf6828beb"
     },
     "ch01a-yuhang-mgo": {
-      "file": "p-45cd6776.rpk",
-      "sha256": "45cd677641068734c990f6f70d81868ec2ce4a86a9b28a5becc6ff9b82048870",
-      "size": 1800544,
+      "file": "p-00529829.rpk",
+      "sha256": "005298299c8062e97034236d4dc1d55f0357b025aaeb2b38af337a0159d5b3c4",
+      "size": 1800336,
       "encrypted": true,
       "entry_count": 99,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-45cd6776.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-45cd6776.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-00529829.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-00529829.rpk"
       ],
-      "wrapped_key": "v1:d832576d21d5ea7a78a9cc48e6de45d091f22af2d3eac2f6b916ac53d6d9cf512cfc48cbb35e2810d695f9b65b275fb03f655f9afbc87ad9a6ee1e05"
+      "wrapped_key": "v1:b153a0d4face7eed4605b36ce2b1252f2cf52aba573ac0f1ba2fde79536284ccbfb48c8a5d48e5f08f45e5c8ad8343a2e6b6c1a7c42fb19be379cbc9"
     },
     "ch01a-yuhang-rng": {
       "file": "p-b737a5ac.rpk",
@@ -345,22 +358,22 @@
       "encrypted": true,
       "entry_count": 207,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-b737a5ac.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-b737a5ac.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-b737a5ac.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-b737a5ac.rpk"
       ],
-      "wrapped_key": "v1:ab4b2db597e6b9037293ec9b791834ef8b625cf106755cbc7c47d283db47c989a375ee06cdf0f4bd0be9a0c2720134d81530e711adf587f3267c9bc7"
+      "wrapped_key": "v1:0e58403d2694515649066cff246c55c97796817a1d6d143e15cbb6b2c287238db77a9c5e5ca3ad3ec691da9c7a9423ec7d1994b3e441c006454b79e5"
     },
     "ch01b-fairy-abc": {
-      "file": "p-6f134190.rpk",
-      "sha256": "6f134190cc76657de293bf6bbb0f51dccaf9d013a046903d23713c54bd0d94c8",
-      "size": 91994,
+      "file": "p-464aff16.rpk",
+      "sha256": "464aff16765b690bb646b79572748167b433eb8995a4fb7a946fa1f2cd3afc98",
+      "size": 5494,
       "encrypted": true,
-      "entry_count": 6,
+      "entry_count": 4,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-6f134190.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-6f134190.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-464aff16.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-464aff16.rpk"
       ],
-      "wrapped_key": "v1:6c19d92069fdc344f8027b7a40ecb04c0fc8824f525eec1c001d61903a06eee1142405811cf20193541e837f1223021b20383787195b1fa78a7ddcaa"
+      "wrapped_key": "v1:7b63d77bfbff937071a4c74aa3543d991b6ea1a522147258417ecce28ac54bb624c4080f3cfd7eec680f72ca951908b5ee23a7bdb397f72018af8933"
     },
     "ch01b-fairy-bgm_hd": {
       "file": "p-a631924e.rpk",
@@ -369,10 +382,10 @@
       "encrypted": true,
       "entry_count": 4,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-a631924e.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-a631924e.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a631924e.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a631924e.rpk"
       ],
-      "wrapped_key": "v1:1354c31a897a5290acbf344c4b06eb269372f9863ae321e849bf383793f05a08a3be395fa9ed9e90150c75ca0991f3bc04dd1e168e3939d4077ff60c"
+      "wrapped_key": "v1:b63b69522e27688b909ce0588dfc4eeed35fbfe5f1b3fe6ae8eb474f7611134dbef936ee1f1f106d47212fb38f98edd180d14adb8d8467d0a598d15f"
     },
     "ch01b-fairy-gop": {
       "file": "p-01792d5a.rpk",
@@ -381,10 +394,10 @@
       "encrypted": true,
       "entry_count": 19,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-01792d5a.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-01792d5a.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-01792d5a.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-01792d5a.rpk"
       ],
-      "wrapped_key": "v1:7f398f481089c9d9497cdc7573a8a0926d59e2b7705ae131c3028a95e0aaa0e47fb730b78d89db3721d0fc3434d1b3239a477b165d945d0c80f019ca"
+      "wrapped_key": "v1:208fd758b88daf91d20db07c35fd113a54a4ec5b5c470b5c3d8976e24041ec67de5908db7951acc24fa710c8c0d3fc450ba425aad48c33cd8a7783b4"
     },
     "ch01b-fairy-maps": {
       "file": "p-5c7670db.rpk",
@@ -393,46 +406,46 @@
       "encrypted": true,
       "entry_count": 5,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-5c7670db.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-5c7670db.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-5c7670db.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-5c7670db.rpk"
       ],
-      "wrapped_key": "v1:e49697a2dd6ad93b8f6dfb5e0d5c8b4762f39105fcd5e7c69b899a6bfc9ef7a9101f510090bf310c7ac4b0637d9e81e7a492559e61e72fc3028a17f5"
+      "wrapped_key": "v1:3a11705db36cd282b0c3c3a86ce6aecd1cebc509e1caa83369d72fb838cbe6ca8825d2787a6e18af764d23f7b4918e9618f3e5445848048a0c4bd15f"
     },
     "ch01b-fairy-maps_hd": {
-      "file": "p-6f2d97db.rpk",
-      "sha256": "6f2d97dba9ab7d606582898f51f9a9848ad82d63ea9a903c1081c80f0b2595df",
-      "size": 7332612,
+      "file": "p-19b09ad7.rpk",
+      "sha256": "19b09ad794166d6c3a65426c9f9360c39ddca227ddec99147be5543afa8ac8ad",
+      "size": 11409148,
       "encrypted": true,
       "entry_count": 85,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-6f2d97db.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-6f2d97db.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-19b09ad7.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-19b09ad7.rpk"
       ],
-      "wrapped_key": "v1:d5bd82d9102e690e53a65cf7a1d1d3041f7a71bef7dd5f5b7897c4b1954745ea8e578df6bf97a301e80acca8ba20c2e7090d5cb5ab9a9d92b9d2220d"
+      "wrapped_key": "v1:00285d3b836a0ae123bc4a72b6241c49b457dfa07b4d79bdf0f3f59bbb5899e8800f74036b7bbe3de4996374995b2e322a7e98e014c51aa95f2fba61"
     },
     "ch01b-fairy-mgo": {
-      "file": "p-fcd3870c.rpk",
-      "sha256": "fcd3870c93893de681895a378907d03d98814fea5825a99802c2bddb9b52faf1",
-      "size": 1227106,
+      "file": "p-f2bfd0bf.rpk",
+      "sha256": "f2bfd0bf9ae64c0eea42f3dd63c689c71386d2cc8c7dc8aa8cb37adaf3a7ecc7",
+      "size": 1228890,
       "encrypted": true,
       "entry_count": 70,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-fcd3870c.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-fcd3870c.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-f2bfd0bf.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-f2bfd0bf.rpk"
       ],
-      "wrapped_key": "v1:a6768a6774d675092a68a7dbdefec148866439865a7e1ad84ab731dfce13ae7a5581f70bcff5cca66ab45a33c1ee0a10807b88a16d300d7d2d45766a"
+      "wrapped_key": "v1:e64c2c1e50f5f1cec8abca3074994c01add2513702bb146224541cab5838882062517837f9bafaf6d85ae3642a8be385ae3399145e7e879e4e008726"
     },
     "ch02-suzhou-abc": {
-      "file": "p-d0f0aa72.rpk",
-      "sha256": "d0f0aa72c1e80cdd63085ecf93bd4b6eda1f96c0ae50829c74ebc9fd33a5cec9",
-      "size": 216522,
+      "file": "p-871bbbc1.rpk",
+      "sha256": "871bbbc1ed5909aca5512e836ba2e912ba575a6fdd82b75e4fde81364ba36fd4",
+      "size": 1173476,
       "encrypted": true,
       "entry_count": 15,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-d0f0aa72.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-d0f0aa72.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-871bbbc1.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-871bbbc1.rpk"
       ],
-      "wrapped_key": "v1:360c3384ab2653b728c4be82feb549000a87b74ad5e22e2199cd0f5beb1b439869e021ade55db289498e702a1a5ef23062089d1b386a176aee256384"
+      "wrapped_key": "v1:2be2e44ad799442365701f975d95cc627340cc910c76fd8348937af6fd90d25a6076787a84daaacfe2865e5e76b6e0c97f8ef2717532cda2c0bab65a"
     },
     "ch02-suzhou-bgm_hd": {
       "file": "p-8a1a4a77.rpk",
@@ -441,10 +454,10 @@
       "encrypted": true,
       "entry_count": 6,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-8a1a4a77.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-8a1a4a77.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-8a1a4a77.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-8a1a4a77.rpk"
       ],
-      "wrapped_key": "v1:311bd8a1e55ad8b3fc0f8d19d5128ccac9fcb8eef05446f66bc15ee4fcad4d4670046d6589ef0b7540c630cab2d9969b3ad9b8bbf674e81b3a151355"
+      "wrapped_key": "v1:79eefd7a347c490b74f03fbeb83ef9685701d6161187d09b8c29b9b9da9878b46e16b5ee8624d2424d54f06761fb0a6bae9946dbc562df1c7d41cb5c"
     },
     "ch02-suzhou-gop": {
       "file": "p-5f32ad62.rpk",
@@ -453,10 +466,10 @@
       "encrypted": true,
       "entry_count": 66,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-5f32ad62.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-5f32ad62.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-5f32ad62.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-5f32ad62.rpk"
       ],
-      "wrapped_key": "v1:7ff553e67bd60b89996768d987439a42e5f06811aa2c978dc8ece208ae90f03f3fd6617bdaa1856c3a7cf0a4343f5c943b6a209d27eb6e71adc7b9e4"
+      "wrapped_key": "v1:5a7fcdbfcb86218fdcfb4d5818b53c2fd1e81025877043937f23d69a2d239815a97b02c224cf1d817a9af7ecf2cb1550905096f4c8d4330f2abd3b84"
     },
     "ch02-suzhou-maps": {
       "file": "p-344aea1d.rpk",
@@ -465,58 +478,58 @@
       "encrypted": true,
       "entry_count": 20,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-344aea1d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-344aea1d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-344aea1d.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-344aea1d.rpk"
       ],
-      "wrapped_key": "v1:b9fa197395e2c65294913961dae243e1da8e5248ff17536a236231f94adc73644d2b16cdd82e0d934bba2efc2b0bc1a3a750798c5e322070d268f567"
+      "wrapped_key": "v1:bab4b01fa71192ba4ccb6524251d383e4da55eba587eab5489e01d732298b9eb1617461e2263d932f83850f9a22498a1f6e84b9da3f0ac67cadcddb4"
     },
     "ch02-suzhou-maps_hd-1": {
-      "file": "p-6ef88c83.rpk",
-      "sha256": "6ef88c8354c4d165b433d02de1f5053cc3af3ad9100b36e6b20368b84c109668",
-      "size": 18478038,
+      "file": "p-094d8db4.rpk",
+      "sha256": "094d8db4d06d57e6e9d93dc7caae59a68a31237ae97524f78fc4043f5bed2a69",
+      "size": 18364398,
       "encrypted": true,
-      "entry_count": 216,
+      "entry_count": 235,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-6ef88c83.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-6ef88c83.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-094d8db4.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-094d8db4.rpk"
       ],
-      "wrapped_key": "v1:987b44f61af1e7f91f74afe58ef3d5e09939f4f6f0d5f412b30d96d33d359252cd172f160ce996c8b206be33aa95b88c642e79470a70c3531016da79"
+      "wrapped_key": "v1:ce846561fb2393dd217f6b87c39723b8cadaa89563f5b938fa0f34974e32f16c03d2491cef26675e3ec54b0748455d11cf1f65261872feb565604045"
     },
     "ch02-suzhou-maps_hd-2": {
-      "file": "p-33cdfc6d.rpk",
-      "sha256": "33cdfc6d677cf0ce9078572f90fbdd8443dbb6459ca2ea215b4c0300ada8784a",
-      "size": 4201694,
+      "file": "p-2ad09111.rpk",
+      "sha256": "2ad091115b19650e36efe8eb296e60ac38d20ceacf2d5866ce2f2bc84854d669",
+      "size": 1418484,
       "encrypted": true,
-      "entry_count": 52,
+      "entry_count": 30,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-33cdfc6d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-33cdfc6d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-2ad09111.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-2ad09111.rpk"
       ],
-      "wrapped_key": "v1:f1ff0802080ff62c3e1e4b9bd134cdb49da51e3ca5dd52a2b5ad1815dd4569cca6bea892586c06a7f8349a068fd5cde312136f771b4cc500a49c5e33"
+      "wrapped_key": "v1:3b0372de559887a8c801ba7e2d12c52d9c77177ad494648035d6ce39eecd4de3fe71f65dc068b78ae63bcfa9f71673df5f85cd952ad17329b85dbde7"
     },
     "ch02-suzhou-mgo": {
-      "file": "p-41d5f6da.rpk",
-      "sha256": "41d5f6daac0529b1f8430f7b17b5b0d78c7bae307e6aaa565904256a781a1488",
-      "size": 2780486,
+      "file": "p-a11d5c16.rpk",
+      "sha256": "a11d5c163207416526b3dabdb98a21d9ab31572e91b8f4e0276aa7ddb72aed1b",
+      "size": 2759542,
       "encrypted": true,
       "entry_count": 138,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-41d5f6da.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-41d5f6da.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a11d5c16.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a11d5c16.rpk"
       ],
-      "wrapped_key": "v1:98280d5624009b9e620b2006f5e934e65f6e64e37e161f8a8be283ad48f9cb2b07889bcfe4e764542ab086f371c019bacacb89f0c7cb56713f6197ef"
+      "wrapped_key": "v1:f3ccbc2e03ca6eed95bd5fa3f8d73016ede7606cf96657f061810182e69bb96b476f002706c0962d9c16875b55be3514f454c552f8857f824277a157"
     },
     "ch03-baihe-abc": {
-      "file": "p-46cb7b95.rpk",
-      "sha256": "46cb7b9508a3e71f1165ba5dbfe6b2177df669f3bf1ccd97f8f2be08812a1907",
-      "size": 1020542,
+      "file": "p-9d1ee622.rpk",
+      "sha256": "9d1ee6221478df7f8f47a78d88649f678cd96e8c96ee2dbf8d2896490461b33d",
+      "size": 3657118,
       "encrypted": true,
-      "entry_count": 75,
+      "entry_count": 66,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-46cb7b95.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-46cb7b95.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-9d1ee622.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-9d1ee622.rpk"
       ],
-      "wrapped_key": "v1:c4ebb65dec89944f9df5d3267f1ddc8499e560988debc74a53943a188e10dffc6be229a90b70c7c6616f125848b84214f4fa60fcdf1ed6aba2edfb7a"
+      "wrapped_key": "v1:b68d250028e8382610239846ffa90a2c3d4f3ca6fe99242933d6d3f03bbed1fc04be77bbaae8bfb268f786680cbf79b3dc1411cd2a24dc964bed1da1"
     },
     "ch03-baihe-bgm_hd": {
       "file": "p-9a6f76d3.rpk",
@@ -525,10 +538,10 @@
       "encrypted": true,
       "entry_count": 3,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-9a6f76d3.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-9a6f76d3.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-9a6f76d3.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-9a6f76d3.rpk"
       ],
-      "wrapped_key": "v1:7e35c0a8a3a778b92675ce91d24ed7f3a31f76387781ff1c4616768e5c0b1a5ce871a6632eb953b89942907931479cd958351d044f01eaee97597ddf"
+      "wrapped_key": "v1:bab5395abc4310a0065a8d2059d483e714ca48d8fc9080449e672ea9041dd4434922e2456839ecd3808047e425e07256d7e595ac12e6968280aa3746"
     },
     "ch03-baihe-gop": {
       "file": "p-20786f80.rpk",
@@ -537,10 +550,10 @@
       "encrypted": true,
       "entry_count": 87,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-20786f80.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-20786f80.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-20786f80.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-20786f80.rpk"
       ],
-      "wrapped_key": "v1:f772208f0272eff1f8cbbf37312a6edcbd6e587ab7c5cefa2edcd57232e065225011be541d840a54ebf618e936baa24898ddd158207fe4fcd72d1a06"
+      "wrapped_key": "v1:d5ea0c8a74dee58fafa63f980a966d7b04d764d1af84d6140cbe3dee3e6f05c28d70f3eecf966b0572f59266b97ec7bbbee7ab1c1499ad41c7666c7f"
     },
     "ch03-baihe-maps": {
       "file": "p-53ae5b45.rpk",
@@ -549,70 +562,82 @@
       "encrypted": true,
       "entry_count": 29,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-53ae5b45.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-53ae5b45.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-53ae5b45.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-53ae5b45.rpk"
       ],
-      "wrapped_key": "v1:77c0a1a00fd6e93a1d790c6f035e6acd463db4bee5b30035301edd399759ce0027ee692a7d65892c4c6658091327a339e98d0e1b9a72f44a4dd52ab1"
+      "wrapped_key": "v1:2ef81694e6cc3fb7f071399cc7633af530944c087f9fb77533c60869a79d722a11d16cdbcff67a676c98285d45d1db14ff24866c9736e7e9a44155a0"
     },
     "ch03-baihe-maps_hd-1": {
-      "file": "p-d5240c43.rpk",
-      "sha256": "d5240c43d64bf8c5fed30d9fec71fb9ad4fff9942b2277bf0e6e76e7e859ba71",
-      "size": 18042968,
+      "file": "p-d16c5348.rpk",
+      "sha256": "d16c53486e4504c27b199ea61ef0f45588f1b51462e587c7ef437db920f651e9",
+      "size": 17942496,
       "encrypted": true,
-      "entry_count": 134,
+      "entry_count": 131,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-d5240c43.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-d5240c43.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-d16c5348.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-d16c5348.rpk"
       ],
-      "wrapped_key": "v1:f77059317f79a3fd32f4fb079a9ec2a15c9001430b9a15b1bab23f699ea9d7d3df646a3e1d60b86152628197831886c84be39fc8dc1c0e69d3146aa4"
+      "wrapped_key": "v1:3d6b47c9270cda4429005c0bafd403ce72850bc63bdd146e2f88ade6d5a8021fbc0a6a85ad03b2286b7d78c1659d2741abee32190a0b11dbe4311291"
     },
     "ch03-baihe-maps_hd-2": {
-      "file": "p-e5c76572.rpk",
-      "sha256": "e5c765721530d992a37c2b51ce2aa5997187982a2a09957b77e8eaebc3de69c1",
-      "size": 18559824,
+      "file": "p-c242f4bc.rpk",
+      "sha256": "c242f4bc268d378316b881e4097fc63041c62b66730072b1f9d5d2f69bcbce22",
+      "size": 18445068,
       "encrypted": true,
-      "entry_count": 63,
+      "entry_count": 83,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-e5c76572.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-e5c76572.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-c242f4bc.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-c242f4bc.rpk"
       ],
-      "wrapped_key": "v1:3f68bb2607412d3324c699adb4839b63a26c4e488569b93aad7f04840b93e32a442acc49a8e39698b61e2e6897094eeae35891e7974bf5645ad89a33"
+      "wrapped_key": "v1:6fc2bdd5c12e9922f151004a0dfd638979edd9f953b6c92b06a3c9a41e309b1f6de0110157eeab28de658adb7a31f2e70b7efc9766d4f1d17a9b4ad6"
     },
     "ch03-baihe-maps_hd-3": {
-      "file": "p-9810711c.rpk",
-      "sha256": "9810711c034908cd73fc5f6ed2b565d35891018c0f8f9694d7d8289be3444e3c",
-      "size": 18059636,
+      "file": "p-34bc46f9.rpk",
+      "sha256": "34bc46f98f96c564fe7e7097253a8a4db48df1991a71569caa62d6bfcaa9f455",
+      "size": 17637386,
       "encrypted": true,
-      "entry_count": 148,
+      "entry_count": 90,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-9810711c.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-9810711c.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-34bc46f9.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-34bc46f9.rpk"
       ],
-      "wrapped_key": "v1:1826d3b25542c231608e0d208937538f6f09c6e93718841683cbfb3a8e6eccfa269306636243c0fecc696914a92faddee0458c66e87bf0f5a26fb4ac"
+      "wrapped_key": "v1:8bafe2daacb83a956cf33d464d34813ecdb4baf934921d5c7c8c8e5f896018b52fba41c432ff0816e617171503e8a40209e22c4949ec11b1fe23c6e5"
     },
     "ch03-baihe-maps_hd-4": {
-      "file": "p-c79b1ae8.rpk",
-      "sha256": "c79b1ae8ab63968d7b1119c19b047654a4659294c5b0422305bb5489b0c0f859",
-      "size": 7888284,
+      "file": "p-646313a7.rpk",
+      "sha256": "646313a72bc84ffafd514e46f52946b32ff82340c1efe96a38fbd9044d3e73c5",
+      "size": 18500660,
       "encrypted": true,
-      "entry_count": 70,
+      "entry_count": 124,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-c79b1ae8.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-c79b1ae8.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-646313a7.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-646313a7.rpk"
       ],
-      "wrapped_key": "v1:248b40ec2214d9096b9535af4b60695c0f0474221545e57fc2d7c0790de092607f6903522d098b7113a2f21a1892e725e37159ee40d7cef66eb1bcbd"
+      "wrapped_key": "v1:bd225cdb45957daab6674f6cfd2586f79c125bc65d43a9bbf2b2148174ac643794318e1f5c193d3633a4f6eb3616b9500e0ab8613238f6cb29851f1b"
+    },
+    "ch03-baihe-maps_hd-5": {
+      "file": "p-7da23c47.rpk",
+      "sha256": "7da23c47cd24ad21296eb20168600a298fd29ff91b3cf3a11b5d2d583b18a83e",
+      "size": 11380122,
+      "encrypted": true,
+      "entry_count": 142,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-7da23c47.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-7da23c47.rpk"
+      ],
+      "wrapped_key": "v1:580c02a9eb8679d4c0826b6555d86d72203606bf4d7418d9a46387a965db18d823164f951b2ab5b37cefa924601c51277b9154ff89b8f8cc50776048"
     },
     "ch03-baihe-mgo": {
-      "file": "p-84fad1b1.rpk",
-      "sha256": "84fad1b1e737fb36af6742f702f74f9a07a4e533f6dd7a85be7b5c508704fb5f",
-      "size": 4938100,
+      "file": "p-b46996c6.rpk",
+      "sha256": "b46996c62a40492098fd276653f167dbe3bd7db9b74a0350b4037f420fec8d1c",
+      "size": 4929524,
       "encrypted": true,
       "entry_count": 157,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-84fad1b1.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-84fad1b1.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-b46996c6.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-b46996c6.rpk"
       ],
-      "wrapped_key": "v1:5d322ef4ebed8878e21aa21b464aabf82d8ad4ea6ab0e1176fc8540664c5536921f0959e86a6c8b9aa7be976570f2e94d07a2f71dd058a5047a6c895"
+      "wrapped_key": "v1:330c393fa13daebafebeefb6d099ac05b8c9ffbec94c15e45b49c3a6a4c356bf6246eaed7061324d3873e56ac36eab14ec3577504bf7b5c8c2ced6fd"
     },
     "ch03-baihe-rng": {
       "file": "p-78b2374e.rpk",
@@ -621,22 +646,22 @@
       "encrypted": true,
       "entry_count": 34,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-78b2374e.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-78b2374e.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-78b2374e.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-78b2374e.rpk"
       ],
-      "wrapped_key": "v1:4c887cbeddd694e07a5caa0ef5b220f5737666366227b307db2a10afa6d65cd761c4121aca4baf6b159b1bdfd0905705b6445896cf6a61c02b4d5bc7"
+      "wrapped_key": "v1:5bc3dd6471a4d0cc1163419259eb427df79208ddc033f24e23d70fa86a742b4a00b624dd01842b911f1195316b00805b6c51b786411eaa05d4ec3764"
     },
     "ch04-yangzhou-abc": {
-      "file": "p-04b2f3ae.rpk",
-      "sha256": "04b2f3ae9211eae644e926c2a05adc9789f687176103952dc9ebbb4b144cbee7",
-      "size": 388486,
+      "file": "p-8f41118e.rpk",
+      "sha256": "8f41118e359b8daa1c428b9327ce9a9e8430faf5b159f21399506387df0b5704",
+      "size": 1281488,
       "encrypted": true,
-      "entry_count": 34,
+      "entry_count": 30,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-04b2f3ae.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-04b2f3ae.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-8f41118e.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-8f41118e.rpk"
       ],
-      "wrapped_key": "v1:6588fa9d63695d791df17af0ea8fdad3431b99a655e22d8d2971415a95ac053056341b95737d452eec3906ee8710df0b7bbcb378320eb784c2d7d145"
+      "wrapped_key": "v1:04ccf2f8c5e57505b3515ce207c6e781f53463a0e2f2d3cc9eae91cf2ac3bac34c060da3e175c5d7dca6cab63155cc988ce0991f04e261c1245e2924"
     },
     "ch04-yangzhou-bgm_hd": {
       "file": "p-21c4b19c.rpk",
@@ -645,10 +670,10 @@
       "encrypted": true,
       "entry_count": 3,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-21c4b19c.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-21c4b19c.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-21c4b19c.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-21c4b19c.rpk"
       ],
-      "wrapped_key": "v1:4e8ae800fd123a4c228ef74ee0c21c13848b6ae38e9fbf789856ba8c0c6a1e01df3618d7e95f2609bec5c8452e86ea636eb586bce9a2036e6e259970"
+      "wrapped_key": "v1:1ca45c857bdaea7a4621753bc8311904043e67fb31e7bee1a4cb130b0c913dcfbacaab5d9e03a508c92d601c5152b55f0d27fe5cda1b0dd69afd03ac"
     },
     "ch04-yangzhou-gop": {
       "file": "p-3f4b0938.rpk",
@@ -657,10 +682,10 @@
       "encrypted": true,
       "entry_count": 83,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-3f4b0938.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-3f4b0938.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-3f4b0938.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-3f4b0938.rpk"
       ],
-      "wrapped_key": "v1:8ae41b8748f9511697f0721c8a9672563908f083168b6960a8d834334e18658a52e86a51a878eafe12f1d3f7f57b406a93f7c6aa2ebf121c61c14b2f"
+      "wrapped_key": "v1:d79fce52073b73d412b7308eb15435ddf4ab1cd2e6851178d6b504aef7b36501dc635eb56ff81dadbc85d76743cd0925dd377f52887d1c6b4338ab6d"
     },
     "ch04-yangzhou-maps": {
       "file": "p-a2dbbe99.rpk",
@@ -669,10 +694,58 @@
       "encrypted": true,
       "entry_count": 27,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-a2dbbe99.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-a2dbbe99.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a2dbbe99.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a2dbbe99.rpk"
       ],
-      "wrapped_key": "v1:7bcf876c0b1ccacea57a0be4bdcd7bdd6e8732d52adcccdc784d40539c0524e504a88f89ce716f0b73d78ff8c949cf14e63c23a42113f29dd5b12dee"
+      "wrapped_key": "v1:8370141d560e5c0a92d24da4c2e5f6a882463ac192bcb8d5e13de76f9a076b2d7d58ad4a3a9eec57527747ef908332264f34f3d120eeb035a094fa66"
+    },
+    "ch04-yangzhou-maps_hd-1": {
+      "file": "p-a1586988.rpk",
+      "sha256": "a1586988779580cbbf6a94a6930b1457398a09252d6c7d1a3020b7fcd6655105",
+      "size": 18587020,
+      "encrypted": true,
+      "entry_count": 114,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a1586988.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a1586988.rpk"
+      ],
+      "wrapped_key": "v1:5419cdbd405f27bf6d1b0d5174f80761098b732252cf140f08c68d3654711a34c5998d3f0343b5d453e7ee13ec70f10f4f9b7fa5e99bd063745989a0"
+    },
+    "ch04-yangzhou-maps_hd-2": {
+      "file": "p-cb2bf9b8.rpk",
+      "sha256": "cb2bf9b82edee669c2673e0fefe3709e4dd9584bfa18cf3979dab39576382933",
+      "size": 18224490,
+      "encrypted": true,
+      "entry_count": 177,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-cb2bf9b8.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-cb2bf9b8.rpk"
+      ],
+      "wrapped_key": "v1:19c2b1302842d911dedaf076541f479b079ac099209e08f89e8c8a9e608b61a9df2fb19e0d9f0d8cb69f1f352bf0d187795e0d169514fd7550acd2a2"
+    },
+    "ch04-yangzhou-maps_hd-3": {
+      "file": "p-c1202679.rpk",
+      "sha256": "c120267938323f5448da1115dc43a3b8de70b38515135ca2c5d86deb832f8dbb",
+      "size": 18501614,
+      "encrypted": true,
+      "entry_count": 110,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-c1202679.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-c1202679.rpk"
+      ],
+      "wrapped_key": "v1:ec98a0fdeb5a6a3cc31adec61b7056cb72b5143e6f63c08a0744df7173e4796af2de4eae003dbadeba3058fb16e2a731f49b1edc9470dff9df618e0f"
+    },
+    "ch04-yangzhou-maps_hd-4": {
+      "file": "p-4e2dd069.rpk",
+      "sha256": "4e2dd0699906097eb1275b228b2eef005c6bd5a78e806aa2dd0bd728bd79d35e",
+      "size": 1545356,
+      "encrypted": true,
+      "entry_count": 25,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-4e2dd069.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-4e2dd069.rpk"
+      ],
+      "wrapped_key": "v1:8bafb0a0574c5e8eeb05ab9ac3b46a696731871068ef73b326b7a26664c3d09de2d0c6146a6d9def2a5df34f96709d81261c895e418a314316ec3081"
     },
     "ch04-yangzhou-mgo": {
       "file": "p-6737915c.rpk",
@@ -681,22 +754,22 @@
       "encrypted": true,
       "entry_count": 186,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-6737915c.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-6737915c.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-6737915c.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-6737915c.rpk"
       ],
-      "wrapped_key": "v1:599835dee379de03551c1b7eaf409c42676083ff2267accfe9312a97b38d54443cbc20324f457aeb4ef688aed2c2e748e25b4bb5a1585b67ec9a0e2c"
+      "wrapped_key": "v1:9c69b7409f591691d4c7b9c560a2bf2c7473d26f018d3f2be2922dbc4f8a172d2fea17b8d7f7ea84358dcce4c29d1b5b844532357674c98b3b029674"
     },
     "ch05-jingcheng-abc": {
-      "file": "p-2e9de214.rpk",
-      "sha256": "2e9de214ffdb3b9aa345c03e48165485c56eb0ad774a03a049fb1631ecc60b6c",
-      "size": 456402,
+      "file": "p-a64a94f1.rpk",
+      "sha256": "a64a94f1d736df8fcee67347f349d581ad9dd0834efb14db7a6125badb208473",
+      "size": 2251514,
       "encrypted": true,
-      "entry_count": 38,
+      "entry_count": 36,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-2e9de214.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-2e9de214.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a64a94f1.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a64a94f1.rpk"
       ],
-      "wrapped_key": "v1:27d20bec397867487c0d1a3f48bde84b2dad2f0b7f4e49081daa8a4a201368adc682aecf1abb7db62d9d3bed117281f4d1416698d239b51364936218"
+      "wrapped_key": "v1:e693f55b5661f01815c3c769c34cffe59ee6d0d7a991b9369602654093da8e42ae857b614fc3669d66dce893a2d9b144b834d808681739ed7421232d"
     },
     "ch05-jingcheng-bgm_hd": {
       "file": "p-a2c9f73d.rpk",
@@ -705,10 +778,10 @@
       "encrypted": true,
       "entry_count": 6,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-a2c9f73d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-a2c9f73d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a2c9f73d.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a2c9f73d.rpk"
       ],
-      "wrapped_key": "v1:7a7785180d17fbdd8e8b89dd27bec4d052ed6d9e3b55eb6030279aa30c9c9bf06dd3d76828af737c5160d5ec7729d3744e658f5f5a72bfc7d9c970b5"
+      "wrapped_key": "v1:70b03504f37e74ee63b4b3bf1d042e9422e704cb395f841ada67ebd63f3e7a7990477ca9b24c1b37d9558f3f5edefca3d4f0dafd5deb3064a3d55c27"
     },
     "ch05-jingcheng-gop": {
       "file": "p-cd742216.rpk",
@@ -717,10 +790,10 @@
       "encrypted": true,
       "entry_count": 79,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-cd742216.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-cd742216.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-cd742216.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-cd742216.rpk"
       ],
-      "wrapped_key": "v1:9cd1c59769caadad589481d150254e57b9d6f89e97d7340d0610d927ed4a72b2fba5de0de76748a57a823dfcb944ed1c23d1c4e19ab1443ce8079c5c"
+      "wrapped_key": "v1:0557b4d340620c2642a199bd961778f6468d06ff159312181980a3ef02ae7acaab32ab0a2ac478770d5a92d3addc890a1cfe9ae7b94af71c66a6fab7"
     },
     "ch05-jingcheng-maps": {
       "file": "p-0354c927.rpk",
@@ -729,22 +802,46 @@
       "encrypted": true,
       "entry_count": 25,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-0354c927.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-0354c927.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-0354c927.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-0354c927.rpk"
       ],
-      "wrapped_key": "v1:2fc06909d78ed61f66fd951ed21245fffe1d24497560bfaffb65305b1a544c10d8b15ded0a40a728e6fb16a9b3b54d56795126ae05c3d3230f28306f"
+      "wrapped_key": "v1:9bc75e08734a9f62d58a45cc8ce55075d71c0b3b4de61938781315f0cdcf98562ef2106975ee7bee8fd138bad13572932ab250511050cc34bd693d77"
+    },
+    "ch05-jingcheng-maps_hd-1": {
+      "file": "p-d9b04140.rpk",
+      "sha256": "d9b04140c2316a0f1e0f297a4ede537ceb392686e7076d9329d9b9f8afd6d32c",
+      "size": 18549136,
+      "encrypted": true,
+      "entry_count": 105,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-d9b04140.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-d9b04140.rpk"
+      ],
+      "wrapped_key": "v1:4eef7e149f9139db4fd9f054f8432c07d33901aa75eb2ee754cc958903dd2b2a0e84ea85c9a69132ecaaf80ac6a8d463c2b3c85c08a762b3db350b4f"
+    },
+    "ch05-jingcheng-maps_hd-2": {
+      "file": "p-5a78ab70.rpk",
+      "sha256": "5a78ab705af9581d17767687ad973a898fea3ccd7afebd6218a3f697bba7d3a2",
+      "size": 17801802,
+      "encrypted": true,
+      "entry_count": 195,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-5a78ab70.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-5a78ab70.rpk"
+      ],
+      "wrapped_key": "v1:c1a229e3d74ae6aa4c68ee779d0085108cbde959c04f4b0a832eaec7ea07af718dba4307fe70c5b22d2cc74d0c2dd0644287969d8cfd786c8e2653d6"
     },
     "ch05-jingcheng-mgo": {
-      "file": "p-a5627417.rpk",
-      "sha256": "a562741731cd22d25d1b2460d49fde15d1e71c5579b7a385ae89f750483191cb",
-      "size": 8494010,
+      "file": "p-6bc4a8f2.rpk",
+      "sha256": "6bc4a8f234e6bafea77e9249f94d9ea20bd015545d7081d923038befb38300b8",
+      "size": 8463274,
       "encrypted": true,
       "entry_count": 283,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-a5627417.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-a5627417.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-6bc4a8f2.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-6bc4a8f2.rpk"
       ],
-      "wrapped_key": "v1:7a26e4952468f1bb33134f64f11cf4e449bdfe2aec3f98bb79156bad48650c3641b89ad5efa3dfe06bc76d700cc2ac336629dcce09e82241b1b711f4"
+      "wrapped_key": "v1:7ece194d7c3097b82c330407ed44a77919095707b499411961c4fb43b8b4d6f0b21ae627a6e31fe1891472f58133994352e4a198f4613da159ba39e6"
     },
     "ch05-jingcheng-rng": {
       "file": "p-32e47b23.rpk",
@@ -753,22 +850,22 @@
       "encrypted": true,
       "entry_count": 72,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-32e47b23.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-32e47b23.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-32e47b23.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-32e47b23.rpk"
       ],
-      "wrapped_key": "v1:558cf1069f3a31903d14e59508ffccb18951e4d202562215a78f07d9450fb204b2f3f535f2092be6dc2643112fa85384aa411c5a99485aa3e63325b7"
+      "wrapped_key": "v1:70c8dc90563f66aff75810c67185a889c52a9965c3651536479bbe3db8dcc2b6f369320981a3577846c3bd493046ccb85c269c87fb836f27f16b64b2"
     },
     "ch06-shushan-abc": {
-      "file": "p-be173baa.rpk",
-      "sha256": "be173baad2c7cd4fc906b89a8331994b6bca722b546edec31d94b5e0603a772f",
-      "size": 1832680,
+      "file": "p-61f9c08f.rpk",
+      "sha256": "61f9c08f809321871f72db55d14e83dd0554c9f99231260c1f88372b04c0feb0",
+      "size": 7028374,
       "encrypted": true,
-      "entry_count": 118,
+      "entry_count": 102,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-be173baa.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-be173baa.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-61f9c08f.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-61f9c08f.rpk"
       ],
-      "wrapped_key": "v1:97ae2ccc8531d694eb90c35c454493367ff3309cac01b74ad60d110d4eb645807218993f05922e98fbbe8086d3bda39a60ec8b0277366250032526fb"
+      "wrapped_key": "v1:1a9fb2be1d4e363e8e4a704a37e7bb09369688e6d9fceb021599452666834c4bd50d2a3f5dc8cda6ddae35c13f5e6013e095ac2876948c90d5044802"
     },
     "ch06-shushan-bgm_hd": {
       "file": "p-94b12e3f.rpk",
@@ -777,10 +874,10 @@
       "encrypted": true,
       "entry_count": 7,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-94b12e3f.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-94b12e3f.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-94b12e3f.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-94b12e3f.rpk"
       ],
-      "wrapped_key": "v1:49d9f89afa4a1e5d9dbe50bb9b487e675aaee1de45263d3934f416cf0bfba4c4c2e796301b8b64ffd692ff12b0ecc790890a18419d7bffcc94d61203"
+      "wrapped_key": "v1:f13d63634f08b6d5335aec9229b181ef5f4c7c249a773e1f39e535bcfbeaef8fd23d955066e6346c85cf74f1c8ce569e31624fdc4545f2ef86fb78e5"
     },
     "ch06-shushan-gop": {
       "file": "p-55c80f76.rpk",
@@ -789,10 +886,10 @@
       "encrypted": true,
       "entry_count": 93,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-55c80f76.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-55c80f76.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-55c80f76.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-55c80f76.rpk"
       ],
-      "wrapped_key": "v1:a594876804df9111c9d9835ad1f69d73b33228892037d763fa919885290f739aa44d9ce8e61a0d8bc308b2745bdb21e841c209ce58598c1ebcd92628"
+      "wrapped_key": "v1:af05e79877c8781a101293c1ab0656cf2ae002fbc28160d5c3416a47dd7f20ecd3b239fb7783385488c1c8af69131b054b40783a5a29d30985cf4736"
     },
     "ch06-shushan-maps": {
       "file": "p-48f2c01d.rpk",
@@ -801,22 +898,46 @@
       "encrypted": true,
       "entry_count": 28,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-48f2c01d.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-48f2c01d.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-48f2c01d.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-48f2c01d.rpk"
       ],
-      "wrapped_key": "v1:25e97f83e1f36c1293c33aa670c3ff1c02fcf33df776862c4c965532915c80fdf7c1743194862a98a3ae47e0f64029bf16b7084e3a326c0266555f6c"
+      "wrapped_key": "v1:ac042f60641dcb5e54da0ad0d4a655a117a3d951eb02660b12cc6c0dd006f33be57b5bccd4b2a5b0695351e2df4d9acd927989825064e3259d9ecd01"
+    },
+    "ch06-shushan-maps_hd-1": {
+      "file": "p-02becf73.rpk",
+      "sha256": "02becf737571e17b61a32aab0ed565f362c02a23b01604af7d25bdce09697f25",
+      "size": 18232200,
+      "encrypted": true,
+      "entry_count": 125,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-02becf73.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-02becf73.rpk"
+      ],
+      "wrapped_key": "v1:c87a464e834fdd6e24415e233c54f9315ceb3aec608e108807001593ae3829f93fbe060ace823599b5d016a0c8a1677dc69c4b495fee34d711d13dcc"
+    },
+    "ch06-shushan-maps_hd-2": {
+      "file": "p-b13f61a9.rpk",
+      "sha256": "b13f61a9b1a1ad7c483fe7372b9393fc9e6ded30299567b563577d987edf5795",
+      "size": 12846818,
+      "encrypted": true,
+      "entry_count": 77,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-b13f61a9.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-b13f61a9.rpk"
+      ],
+      "wrapped_key": "v1:bd200816f0d93a35150aa917d9c7d77a94c54ad56a23098b3f571a67d99ee849c95c549fa0acc15a8446b18fb689537aa345f3bc62fe17d982743133"
     },
     "ch06-shushan-mgo": {
-      "file": "p-ef284bbf.rpk",
-      "sha256": "ef284bbf0d75959d2b8828171df561b39224c664a2db9cbedabef4cd741e89f4",
-      "size": 6441100,
+      "file": "p-f114077a.rpk",
+      "sha256": "f114077af3803d5941f20e0c1c5d823227b42b0a6744c554f3c6ed6040014bd3",
+      "size": 6412714,
       "encrypted": true,
       "entry_count": 150,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-ef284bbf.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-ef284bbf.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-f114077a.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-f114077a.rpk"
       ],
-      "wrapped_key": "v1:2e6776faaf8f45ead4594f81332af249d0503dd24a3afcb1602311d9f63fc49ded57e2d876061116df350f4516c82183d1f347c8cb1805bd16f1d040"
+      "wrapped_key": "v1:b2031568d223a7dd7593f42ff4f1b7903069f7145c13216d0e4750313651c505b6eb2c68eebb96d61cbf7bb8c44114e9ecc73767483479c3fdd9aac4"
     },
     "ch06-shushan-rng": {
       "file": "p-87fb1c2b.rpk",
@@ -825,22 +946,22 @@
       "encrypted": true,
       "entry_count": 134,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-87fb1c2b.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-87fb1c2b.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-87fb1c2b.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-87fb1c2b.rpk"
       ],
-      "wrapped_key": "v1:d4696e6121947323a17f972a945b4eb5e2e4a56eda3a04ba5d95bb5181e33750b211f70f4e7962ec63b90d98cc2a77ae9c659c27a8cef04aff9ae478"
+      "wrapped_key": "v1:4285019ed3d1ce2ca3a55ce3e71f5b0d8986dab9a6d92e3427c5d4c9704aee6f167674c82776b968543c2372496a51c694776e44e5ed3eaa6f4cd684"
     },
     "ch07-dali-abc": {
-      "file": "p-b825b0c1.rpk",
-      "sha256": "b825b0c1fe33b0f30858367df34cccd7bb4cdd68d4f402006a63cfe56884e979",
-      "size": 1342302,
+      "file": "p-830f0d7b.rpk",
+      "sha256": "830f0d7b562e4739a91c1c1df10a516a6001e6ea77584854b634ad5082262178",
+      "size": 3698046,
       "encrypted": true,
-      "entry_count": 99,
+      "entry_count": 84,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-b825b0c1.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-b825b0c1.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-830f0d7b.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-830f0d7b.rpk"
       ],
-      "wrapped_key": "v1:14524e2544f57faa4111dfaa6d446fae736d821c161748b07dc70ed408a9ac194a8389df25d5b13c3091bea81efcb6084b8efcd931a380ab7a3a59ff"
+      "wrapped_key": "v1:304f46ecc892dc9618fd31641589500f391ad53a06f48172ac1327d2198dfa2da518171897c51bbb7068bd38264cca5421347e865b465f42edada011"
     },
     "ch07-dali-bgm_hd": {
       "file": "p-21921d5b.rpk",
@@ -849,10 +970,10 @@
       "encrypted": true,
       "entry_count": 2,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-21921d5b.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-21921d5b.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-21921d5b.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-21921d5b.rpk"
       ],
-      "wrapped_key": "v1:a4a97c67d4da8a27d2ca308dde99829c0e14a5aea4f3366dbc114441b55a040355f87568b723dca95939bbbb468d3e0c172a90a7c5c59d1eb66ed169"
+      "wrapped_key": "v1:0c856fd4caa786dd74d77b5fe3dbff120b7d2e7a3d0534fb824394db3dd3038fd35aa03fd7e6ed732ed81af7fb1033421c76b76b978de15a20824917"
     },
     "ch07-dali-gop": {
       "file": "p-dc8f2ec6.rpk",
@@ -861,10 +982,10 @@
       "encrypted": true,
       "entry_count": 119,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-dc8f2ec6.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-dc8f2ec6.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-dc8f2ec6.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-dc8f2ec6.rpk"
       ],
-      "wrapped_key": "v1:f477cde9f5a0e79b2cd43eed06432e1d451b4e1bef9481c2f1ec2e71801d305f0636c42f7805bfecc635827cd545511cebea7e425888a1a4113453f3"
+      "wrapped_key": "v1:81a7f7732467d8f7803ba5e8ccd5640de64f14a5732e1f7878be8e89bb9abdaae44ae3865a2cedb7f407b8a8883e1e6ab40d647fe80ce5912c0bca78"
     },
     "ch07-dali-maps": {
       "file": "p-176592a8.rpk",
@@ -873,34 +994,34 @@
       "encrypted": true,
       "entry_count": 26,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-176592a8.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-176592a8.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-176592a8.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-176592a8.rpk"
       ],
-      "wrapped_key": "v1:aff1b4a387b9c24d3a80b854eac0cef1e3830cf5b6f652f03ef709250b8b79746d6842f95091e3c613373ace4b374914b74b1d0185e584c99937547c"
+      "wrapped_key": "v1:ef3a264b949850b5ec3ef88119a5550b158d1ed4cead1dd7feb6a5e858c0e09c159d8b0092f268f1d6d7c413fb51770108a2b298aa4ae2f0573c64ff"
     },
     "ch07-dali-mgo": {
-      "file": "p-bc23b687.rpk",
-      "sha256": "bc23b687eb4fa78613cda5ba95a7171004a9a18674167349f761214c5ef7da33",
-      "size": 7853954,
+      "file": "p-a8a5b5b6.rpk",
+      "sha256": "a8a5b5b6042b37415278b34c09d538a7c8358ef913be1fc0713a8222346b53a6",
+      "size": 7923570,
       "encrypted": true,
       "entry_count": 172,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-bc23b687.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-bc23b687.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-a8a5b5b6.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-a8a5b5b6.rpk"
       ],
-      "wrapped_key": "v1:e074b3ec954c0d51284c322cb17863445bea7af675d40971af9feebd374b6e6000f631569aead2705d884fbe8ab957073295a6953041e5765747fa43"
+      "wrapped_key": "v1:fdb5efced3390e48c0b4970dcb6cfe522ae0a7460d59227fe79150a9567043f1afe0dbcb5f25d0e833c77955fe4dc387e5f669fa5c14400cd7d01b42"
     },
     "ch08-endgame-abc": {
-      "file": "p-a52a57b0.rpk",
-      "sha256": "a52a57b007c68b785f60e4ffc8e4f37820c24268cb3abbf3ba099f8889838c5d",
-      "size": 1631196,
+      "file": "p-aa781971.rpk",
+      "sha256": "aa781971378d89a3136c4e712cb0fe63a1d7ca7a17f5b8334008ae70071759dd",
+      "size": 6174716,
       "encrypted": true,
-      "entry_count": 86,
+      "entry_count": 77,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-a52a57b0.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-a52a57b0.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-aa781971.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-aa781971.rpk"
       ],
-      "wrapped_key": "v1:19b5914da0513e1a91786f2b8f098fa46a0b0d78c0b98afba5ee410cf2177fd12a6601d1d1f236c08eb8dc4e66dec604104f9aa1de25d2955d7089c7"
+      "wrapped_key": "v1:73603e0c897d8d73b2bf7151616a8b928f6e6a3d2a890701c47e53d4243e2248b9d7a3b822877ba5139d787374102ca4a57f37a316d0663740df1f8b"
     },
     "ch08-endgame-bgm_hd": {
       "file": "p-4f718d4f.rpk",
@@ -909,10 +1030,10 @@
       "encrypted": true,
       "entry_count": 6,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-4f718d4f.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-4f718d4f.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-4f718d4f.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-4f718d4f.rpk"
       ],
-      "wrapped_key": "v1:c73eae49add000ffed0f5fcf671a4fe19e318c404f1a0fe416ea1447497264af92ce740f029c30e3aa0045c129c0b16521ca8be1bc7e9f7df345215c"
+      "wrapped_key": "v1:7a2a68672f716fcd7aa5a76e0b68488b6e06e3c0ddd39a9226a7ed31198d5b4e72cb9c7b5def357d8349dfe13b5eaef3327af7f233c4ff842cb45ade"
     },
     "ch08-endgame-gop": {
       "file": "p-e3a84efd.rpk",
@@ -921,10 +1042,10 @@
       "encrypted": true,
       "entry_count": 114,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-e3a84efd.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-e3a84efd.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-e3a84efd.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-e3a84efd.rpk"
       ],
-      "wrapped_key": "v1:12ad435229139547d2fbaefd91b4935394899942f4bc31130a52deb86217a1affd64b097a539de201662c52e4558d3d7091200b844176d2cdd7d9abe"
+      "wrapped_key": "v1:8e9e450ed27e75e994e707dea6dc1a0d8133df20ce9be2d3244a46f0a921a3aa7e678bd0ae4b5ca4617efc33a837e860c5b71f15887e2bce56cf96fc"
     },
     "ch08-endgame-maps": {
       "file": "p-c9ffb5a1.rpk",
@@ -933,22 +1054,22 @@
       "encrypted": true,
       "entry_count": 24,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-c9ffb5a1.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-c9ffb5a1.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-c9ffb5a1.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-c9ffb5a1.rpk"
       ],
-      "wrapped_key": "v1:4141509d112fef01d9cb12fd37e00fd0e33313691b484b84e97b6fca9b24e48c749a3f668215fb1e5542ab718366b375cfd406192961a3e9a9e9b925"
+      "wrapped_key": "v1:a2e5a88fff404888826696926427a50a0be6a67aef6b0d70698beb367af80f273e15c8ad509c2d898d3769a2b5a88e6715b8f605f1ae51ff7971a1b5"
     },
     "ch08-endgame-mgo": {
-      "file": "p-44f0ae29.rpk",
-      "sha256": "44f0ae293f76a954ee1afce62e7776a9d9525d1df39219931cce5197af567c4d",
-      "size": 5776988,
+      "file": "p-de533d3a.rpk",
+      "sha256": "de533d3adcc7ce3cbf551af130a9f9db49a3a79c4c1309defee3668ed64d2798",
+      "size": 5698980,
       "encrypted": true,
       "entry_count": 194,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-44f0ae29.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-44f0ae29.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-de533d3a.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-de533d3a.rpk"
       ],
-      "wrapped_key": "v1:1d8fce563944682a5f73aae7d7c87272cc713863690082f15f9d0a5969fd2c4056f0bc536cb7ce6ce2570f0a35919238c12acaf7be4091d8dba35c23"
+      "wrapped_key": "v1:f97af8427ba098714498e493a4b088f85fad1a04a9eb9c9939a76f214b749dbaf8eddd7d37cbb05e800a553209a50ad11effe6e5aca0dc8c598d722d"
     },
     "ch08-endgame-rng": {
       "file": "p-9c693a06.rpk",
@@ -957,10 +1078,22 @@
       "encrypted": true,
       "entry_count": 338,
       "urls": [
-        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v8/p-9c693a06.rpk",
-        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v8/p-9c693a06.rpk"
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-9c693a06.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-9c693a06.rpk"
       ],
-      "wrapped_key": "v1:cecdfd1c629ddbfd5d67220694edef4b4d4cbe36024b5ac0f7a93368031c7da8912526fe1b77739c8fde2ce805819f6ca7dcbb726396b69f9ca306cf"
+      "wrapped_key": "v1:b927ba97f4b06602fa9bb8d8a1d9ab86a899d7be407f32ed7b8c815fe067cf32e66f28607d620ef91eb876d50e70b2e7fcd0c6b7f25dba0b09eea9a1"
+    },
+    "orig-saves-data": {
+      "file": "p-db0f3035.rpk",
+      "sha256": "db0f3035d3b4392023377f5662672fcfa5772cf75a783fc2876407e2229f8a9f",
+      "size": 2394228,
+      "encrypted": true,
+      "entry_count": 50,
+      "urls": [
+        "https://raw.githubusercontent.com/HclX/RePal_Packs/packs-v9/p-db0f3035.rpk",
+        "https://cdn.jsdelivr.net/gh/HclX/RePal_Packs@packs-v9/p-db0f3035.rpk"
+      ],
+      "wrapped_key": "v1:f879eb226a881ade9e1110eb76a31f68ad87a12e0d705a930c6ec4020420d18bb9dce6e26114d6b9b93a9623a4a93e9b0c725d9c45ec034775dfbeef"
     }
   },
   "scenes": {
@@ -1371,6 +1504,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1383,6 +1517,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1395,6 +1530,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1407,6 +1543,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1419,6 +1556,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1431,6 +1569,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1443,6 +1582,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1455,6 +1595,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1467,6 +1608,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1479,6 +1621,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1491,6 +1634,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1503,6 +1647,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1515,6 +1660,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1527,6 +1673,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1539,6 +1686,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1551,6 +1699,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1563,6 +1712,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1575,6 +1725,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1587,6 +1738,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1599,6 +1751,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1611,6 +1764,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1623,6 +1777,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1635,6 +1790,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1647,6 +1803,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1659,6 +1816,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1671,6 +1829,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1683,6 +1842,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1695,6 +1855,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1707,6 +1868,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1719,6 +1881,7 @@
       "ch03-baihe-maps_hd-2",
       "ch03-baihe-maps_hd-3",
       "ch03-baihe-maps_hd-4",
+      "ch03-baihe-maps_hd-5",
       "ch03-baihe-mgo",
       "ch03-baihe-rng"
     ],
@@ -1727,6 +1890,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "77": [
@@ -1734,6 +1901,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "78": [
@@ -1741,6 +1912,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "79": [
@@ -1748,6 +1923,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "80": [
@@ -1755,6 +1934,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "81": [
@@ -1762,6 +1945,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "82": [
@@ -1769,6 +1956,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "83": [
@@ -1776,6 +1967,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "84": [
@@ -1783,6 +1978,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "85": [
@@ -1790,6 +1989,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "86": [
@@ -1797,6 +2000,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "87": [
@@ -1804,6 +2011,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "88": [
@@ -1811,6 +2022,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "89": [
@@ -1818,6 +2033,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "90": [
@@ -1825,6 +2044,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "91": [
@@ -1832,6 +2055,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "92": [
@@ -1839,6 +2066,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "93": [
@@ -1846,6 +2077,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "94": [
@@ -1853,6 +2088,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "95": [
@@ -1860,6 +2099,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "96": [
@@ -1867,6 +2110,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "97": [
@@ -1874,6 +2121,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "98": [
@@ -1881,6 +2132,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "99": [
@@ -1888,6 +2143,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "100": [
@@ -1895,6 +2154,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "101": [
@@ -1902,6 +2165,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "102": [
@@ -1909,6 +2176,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "103": [
@@ -1916,6 +2187,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "104": [
@@ -1923,6 +2198,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "105": [
@@ -1930,6 +2209,10 @@
       "ch04-yangzhou-bgm_hd",
       "ch04-yangzhou-gop",
       "ch04-yangzhou-maps",
+      "ch04-yangzhou-maps_hd-1",
+      "ch04-yangzhou-maps_hd-2",
+      "ch04-yangzhou-maps_hd-3",
+      "ch04-yangzhou-maps_hd-4",
       "ch04-yangzhou-mgo"
     ],
     "106": [
@@ -1937,6 +2220,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1945,6 +2230,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1953,6 +2240,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1961,6 +2250,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1969,6 +2260,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1977,6 +2270,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1985,6 +2280,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -1993,6 +2290,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2001,6 +2300,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2009,6 +2310,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2017,6 +2320,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2025,6 +2330,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2033,6 +2340,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2041,6 +2350,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2049,6 +2360,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2057,6 +2370,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2065,6 +2380,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2073,6 +2390,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2081,6 +2400,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2089,6 +2410,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2097,6 +2420,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2105,6 +2430,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2113,6 +2440,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2121,6 +2450,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2129,6 +2460,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2137,6 +2470,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2145,6 +2480,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2153,6 +2490,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2161,6 +2500,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2169,6 +2510,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2177,6 +2520,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2185,6 +2530,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2193,6 +2540,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2201,6 +2550,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2209,6 +2560,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2217,6 +2570,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2225,6 +2580,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2233,6 +2590,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2241,6 +2600,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2249,6 +2610,8 @@
       "ch05-jingcheng-bgm_hd",
       "ch05-jingcheng-gop",
       "ch05-jingcheng-maps",
+      "ch05-jingcheng-maps_hd-1",
+      "ch05-jingcheng-maps_hd-2",
       "ch05-jingcheng-mgo",
       "ch05-jingcheng-rng"
     ],
@@ -2257,6 +2620,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2265,6 +2630,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2273,6 +2640,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2281,6 +2650,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2289,6 +2660,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2297,6 +2670,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2305,6 +2680,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2313,6 +2690,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2321,6 +2700,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2329,6 +2710,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2337,6 +2720,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2345,6 +2730,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2353,6 +2740,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2361,6 +2750,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2369,6 +2760,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2377,6 +2770,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2385,6 +2780,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2393,6 +2790,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2401,6 +2800,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2409,6 +2810,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2417,6 +2820,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2425,6 +2830,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2433,6 +2840,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2441,6 +2850,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2449,6 +2860,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2457,6 +2870,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2465,6 +2880,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2473,6 +2890,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2481,6 +2900,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2489,6 +2910,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2497,6 +2920,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2505,6 +2930,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2513,6 +2940,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2521,6 +2950,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2529,6 +2960,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2537,6 +2970,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2545,6 +2980,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2553,6 +2990,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2561,6 +3000,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -2569,6 +3010,8 @@
       "ch06-shushan-bgm_hd",
       "ch06-shushan-gop",
       "ch06-shushan-maps",
+      "ch06-shushan-maps_hd-1",
+      "ch06-shushan-maps_hd-2",
       "ch06-shushan-mgo",
       "ch06-shushan-rng"
     ],
@@ -3403,8 +3846,8 @@
     {
       "kdf": "pbkdf2-sha256",
       "iterations": 600000,
-      "salt": "3c0f4651987d9f96f4b1963b9189026d",
-      "wrapped": "v1:e30a5cc7c44b181d056924ec3c7312b4808ed97cf872cbe22e0d2ca47045f13c0d77c3790b0634d1754d7ee24c223335d7a42f7f0ebf29fbf8b82b2c"
+      "salt": "a296afecf5bf8dd2db76af7efc0d361c",
+      "wrapped": "v1:7fc78e98d8c41d9e65492d395cce977e30fda501636314ac5ae1c9d1999e73e70e21a10f0ce015251c8c6ba553ab11b4251d3f6776e9b05b640fbc78"
     }
   ]
 }
